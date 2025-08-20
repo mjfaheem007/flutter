@@ -17,7 +17,7 @@ dependencies:
   yaml: ^3.1.2
 
 dev_dependencies:
-  build: ^2.4.0
+  build: ^3.0.2
   build_runner: ^2.4.2
   build_web_compilers: ^4.0.3
   grinder: ^0.9.4
